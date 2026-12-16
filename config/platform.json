@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "state": "state/platform.sqlite3",
+  "output": "output",
+  "projects_dir": "config/projects",
+  "agents_file": "config/agents.json",
+  "stuck_after_minutes": 60,
+  "timezone": "Asia/Tehran"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "telegram",
+  "name": "پروژه تلگرام",
+  "order": 1,
+  "enabled": true,
+  "sources": [
+    {"id": "1001", "name": "کنکور ۱۴۰۵ رسمی", "type": "telegram_export", "path": "sources/telegram/source-1.json"},
+    {"id": "1002", "name": "تیزهوشان و نمونه دولتی", "type": "telegram_export", "path": "sources/telegram/source-2.json"}
+  ],
+  "stages": [
+    {"id": "read", "agent": "ingest"},
+    {"id": "normalize", "agent": "normalize"},
+    {"id": "validate", "agent": "validate"},
+    {"id": "dedupe", "agent": "dedupe"},
+    {"id": "compose", "agent": "compose"},
+    {"id": "gate", "agent": "gate"},
+    {"id": "publish", "agent": "publish"}
+  ],
+  "gate_before": "publish",
+  "options": {
+    "source_kind": "telegram",
+    "allowed_source_ids": ["1001", "1002"],
+    "allowed_references": ["کنکور ۱۴۰۵ رسمی", "تیزهوشان و نمونه دولتی", "مرکز ارزشیابی آموزش و پرورش"],
+    "strip_channel_footer": true,
+    "dedupe_keys": ["text"],
+    "compose_style": "telegram",
+    "filename_style": "source-item"
+  }
+}

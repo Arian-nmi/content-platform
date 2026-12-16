@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "ingest": {"module": "content_platform.agents", "class": "IngestAgent", "max_attempts": 2},
+    "normalize": {"module": "content_platform.agents", "class": "NormalizeAgent", "max_attempts": 2},
+    "validate": {"module": "content_platform.agents", "class": "ValidateAgent", "max_attempts": 2},
+    "dedupe": {"module": "content_platform.agents", "class": "DedupeAgent", "max_attempts": 2},
+    "compose": {"module": "content_platform.agents", "class": "ComposeAgent", "max_attempts": 2},
+    "gate": {"module": "content_platform.agents", "class": "GateAgent", "max_attempts": 2},
+    "publish": {"module": "content_platform.agents", "class": "PublishAgent", "max_attempts": 2}
+  }
+}

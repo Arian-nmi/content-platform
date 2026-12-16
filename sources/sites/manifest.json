@@ -1,0 +1,26 @@
+[
+  {
+    "id": "yjc",
+    "url": "https://www.yjc.ir/fa/rss/7/168",
+    "gateway": "https://r.jina.ai/https://www.yjc.ir/fa/rss/7/168",
+    "retrieval": "Jina Reader raw HTML/XML mode; original RSS XML bytes saved without modification",
+    "retrieved_at_utc": "2026-12-16T06:50:10.343451+00:00",
+    "file": "sources/sites/yjc.xml",
+    "sha256": "c9aeb337bb70bd83c27627c2659a68ea95aa0911afa4d8770a28244113e684ab",
+    "items": 16,
+    "title": "باشگاه خبرنگاران جوان | آخرین اخبار ایران و جهان | YJC",
+    "last_build_date": "Wed, 16 Dec 2026 10:15:02 +0330"
+  },
+  {
+    "id": "irib",
+    "url": "https://www.irib-news.ir/fa/rss/8/26",
+    "gateway": "https://r.jina.ai/https://www.irib-news.ir/fa/rss/8/26",
+    "retrieval": "Jina Reader raw HTML/XML mode; original RSS XML bytes saved without modification",
+    "retrieved_at_utc": "2026-12-16T06:50:10.350164+00:00",
+    "file": "sources/sites/irib.xml",
+    "sha256": "f8090aad5fa4bc2d5d47f5835a9093dd00f8138a192cf764c2e1dc6ef1c66051",
+    "items": 40,
+    "title": "خبرگزاری صدا و سیما | IRIB NEWS AGENCY",
+    "last_build_date": "Fri, 04 Sep 2026 12:05:31 +0330"
+  }
+]

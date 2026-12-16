@@ -1,0 +1,28 @@
+{
+  "id": "sites",
+  "name": "پروژه سایت‌ها",
+  "order": 2,
+  "enabled": true,
+  "sources": [
+    {"id": "yjc", "name": "باشگاه خبرنگاران جوان", "type": "rss", "path": "sources/sites/yjc.xml", "url": "https://www.yjc.ir/fa/rss/7/168", "allowed_domains": ["yjc.ir"]},
+    {"id": "irib", "name": "خبرگزاری صدا و سیما", "type": "rss", "path": "sources/sites/irib.xml", "url": "https://www.irib-news.ir/fa/rss/8/26", "allowed_domains": ["irib-news.ir", "iribnews.ir"]}
+  ],
+  "stages": [
+    {"id": "read", "agent": "ingest"},
+    {"id": "normalize", "agent": "normalize"},
+    {"id": "dedupe", "agent": "dedupe"},
+    {"id": "validate", "agent": "validate"},
+    {"id": "compose", "agent": "compose"},
+    {"id": "gate", "agent": "gate"},
+    {"id": "publish", "agent": "publish"}
+  ],
+  "gate_before": "publish",
+  "options": {
+    "source_kind": "rss",
+    "dedupe_keys": ["url", "title_body"],
+    "min_title_length": 5,
+    "compose_style": "site",
+    "include_source_link": true,
+    "filename_style": "source-item"
+  }
+}
